@@ -1,0 +1,20 @@
+{
+  "name": "librechat-e2b-bridge",
+  "version": "1.0.0",
+  "description": "Bridge service implementing LibreChat's Code Interpreter API contract, backed by E2B sandboxes.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@e2b/code-interpreter": "^1.0.0",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "nanoid": "^3.3.7",
+    "mime-types": "^2.1.35"
+  }
+}
