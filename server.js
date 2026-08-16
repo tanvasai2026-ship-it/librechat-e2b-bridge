@@ -45,6 +45,10 @@ if (!BRIDGE_API_KEY) {
   console.error('Missing required env var: BRIDGE_API_KEY');
   process.exit(1);
 }
+// Add this BEFORE the auth middleware block
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok', activeSessions: sessions.size });
+});
 
 // ---------------------------------------------------------------------------
 // Auth middleware — LibreChat sends the configured LIBRECHAT_CODE_API_KEY.
