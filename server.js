@@ -404,12 +404,6 @@ app.delete('/files/:session_id/:fileId', async (req, res) => {
   }
 });
 
-// ---------------------------------------------------------------------------
-// Health check (for Railway)
-// ---------------------------------------------------------------------------
-app.get('/health', (req, res) => {
-  res.json({ status: 'ok', activeSessions: sessions.size });
-});
 
 const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => {
